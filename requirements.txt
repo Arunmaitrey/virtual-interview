@@ -1,0 +1,16 @@
+requests
+PyPDF2
+fastapi
+unicorn
+
+uvicorn
+awscli
+boto3
+python-multipart
+docx
+python-docx
+
+amazon-transcribe
+aiofile
+sounddevice
+TTS
